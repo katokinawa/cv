@@ -12,7 +12,7 @@ import {
   SiNodedotjs,
   SiExpress,
   SiMongodb,
-  SiPostgresql,
+  SiMysql,
   SiPhp,
   SiGit,
   SiWebpack,
@@ -34,7 +34,7 @@ const SKILL_ICONS = {
   TypeScript: SiTypescript,
   HTML5: SiHtml5,
   CSS3: SiCss3,
-  "Redux Toolkit": SiRedux,
+  Redux: SiRedux,
   "React Router": SiReactrouter,
   "Next.js": SiNextdotjs,
   Vite: SiVite,
@@ -42,7 +42,7 @@ const SKILL_ICONS = {
   "Express.js": SiExpress,
   MongoDB: SiMongodb,
   Mongoose: FaDatabase,
-  PostgreSQL: SiPostgresql,
+  MySQL: SiMysql,
   PHP: SiPhp,
   Git: SiGit,
   GitHub: SiGithub,
@@ -52,7 +52,7 @@ const SKILL_ICONS = {
   Postman: SiPostman,
   Nginx: SiNginx,
   Bash: FaTerminal,
-  ModX: FaServer,
+  MODX: FaServer,
   "1С-Битрикс": FaServer,
 };
 
@@ -72,10 +72,9 @@ function Skills() {
       <div className={styles.grid}>
         <div className={styles.category}>
           <h3 className={styles.categoryTitle}>Frontend</h3>
-          <p className={styles.level}>Продвинутый</p>
           <ul className={styles.skillsList}>
             {content.skills.frontend.map((skill, i) => {
-              const Icon = SKILL_ICONS[skill] || SiReact;
+              const Icon = SKILL_ICONS[skill] || VscCode;
               return (
                 <li key={i} className={styles.skill}>
                   <Icon className={styles.skillIcon} />
@@ -88,10 +87,9 @@ function Skills() {
 
         <div className={styles.category}>
           <h3 className={styles.categoryTitle}>Backend</h3>
-          <p className={styles.level}>Средний</p>
           <ul className={styles.skillsList}>
             {content.skills.backend.map((skill, i) => {
-              const Icon = SKILL_ICONS[skill] || SiReact;
+              const Icon = SKILL_ICONS[skill] || VscCode;
               return (
                 <li key={i} className={styles.skill}>
                   <Icon className={styles.skillIcon} />
@@ -104,10 +102,9 @@ function Skills() {
 
         <div className={styles.category}>
           <h3 className={styles.categoryTitle}>Инструменты</h3>
-          <p className={styles.level}>Удобства разработки</p>
           <ul className={styles.skillsList}>
             {content.skills.tools.map((skill, i) => {
-              const Icon = SKILL_ICONS[skill] || SiReact;
+              const Icon = SKILL_ICONS[skill] || VscCode;
               return (
                 <li key={i} className={styles.skill}>
                   <Icon className={styles.skillIcon} />
