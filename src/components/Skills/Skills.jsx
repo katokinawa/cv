@@ -70,50 +70,27 @@ function Skills() {
     >
       <h2 className={styles.title}>Навыки</h2>
       <div className={styles.grid}>
-        <div className={styles.category}>
-          <h3 className={styles.categoryTitle}>Frontend</h3>
-          <ul className={styles.skillsList}>
-            {content.skills.frontend.map((skill, i) => {
-              const Icon = SKILL_ICONS[skill] || VscCode;
-              return (
-                <li key={i} className={styles.skill}>
-                  <Icon className={styles.skillIcon} />
-                  <span className={styles.skillName}>{skill}</span>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-
-        <div className={styles.category}>
-          <h3 className={styles.categoryTitle}>Backend</h3>
-          <ul className={styles.skillsList}>
-            {content.skills.backend.map((skill, i) => {
-              const Icon = SKILL_ICONS[skill] || VscCode;
-              return (
-                <li key={i} className={styles.skill}>
-                  <Icon className={styles.skillIcon} />
-                  <span className={styles.skillName}>{skill}</span>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-
-        <div className={styles.category}>
-          <h3 className={styles.categoryTitle}>Инструменты</h3>
-          <ul className={styles.skillsList}>
-            {content.skills.tools.map((skill, i) => {
-              const Icon = SKILL_ICONS[skill] || VscCode;
-              return (
-                <li key={i} className={styles.skill}>
-                  <Icon className={styles.skillIcon} />
-                  <span className={styles.skillName}>{skill}</span>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
+        {[
+          ["Интерфейсы", content.skills.frontend],
+          ["Backend", content.skills.backend],
+          ["Инструменты", content.skills.tools],
+          ["Хостинг и CMS", content.skills.hosting],
+        ].map(([label, skills]) => (
+          <div className={styles.category} key={label}>
+            <h3 className={styles.categoryTitle}>{label}</h3>
+            <ul className={styles.skillsList}>
+              {skills.map((skill) => {
+                const Icon = SKILL_ICONS[skill] || VscCode;
+                return (
+                  <li key={skill} className={styles.skill}>
+                    <Icon className={styles.skillIcon} aria-hidden="true" />
+                    <span className={styles.skillName}>{skill}</span>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))}
       </div>
     </section>
   );
