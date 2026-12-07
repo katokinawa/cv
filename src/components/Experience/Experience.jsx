@@ -31,7 +31,7 @@ function Experience() {
 
             <p className={styles.description}>{exp.description}</p>
 
-            <h4 className={styles.subtitle}>Обязанности:</h4>
+            <h4 className={styles.subtitle}>Что сделал</h4>
             <ul className={styles.list}>
               {exp.achievements.map((item, idx) => (
                 <li key={idx} className={styles.listItem}>
@@ -40,7 +40,7 @@ function Experience() {
               ))}
             </ul>
 
-            <h4 className={styles.subtitle}>Технологии:</h4>
+            <h4 className={styles.subtitle}>Технологии</h4>
             <div className={styles.tech}>
               {exp.technologies.map((tech, idx) => (
                 <span key={idx} className={styles.techTag}>
@@ -51,7 +51,7 @@ function Experience() {
 
             {exp.projects && exp.projects.length > 0 && (
               <>
-                <h4 className={styles.subtitle}>Проекты:</h4>
+                <h4 className={styles.subtitle}>Сайты клиники</h4>
                 <div className={styles.projects}>
                   {exp.projects.map((proj, idx) => (
                     <a
