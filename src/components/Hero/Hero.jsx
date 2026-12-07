@@ -40,10 +40,6 @@ function Hero() {
     }, 500); // Длительность анимации закрытия
   };
 
-  const titleWords = content.hero.title.split(" ");
-  const firstPart = titleWords.slice(0, 2).join(" ");
-  const secondPart = titleWords.slice(2).join(" ");
-
   return (
     <section className={styles.container}>
       <div className={styles.content}>
@@ -52,11 +48,7 @@ function Hero() {
           {content.hero.status}
         </div>
 
-        <h1 className={styles.title}>
-          {firstPart}
-          <br />
-          <span className={styles.titleAccent}>{secondPart}</span>
-        </h1>
+        <h1 className={styles.title}>{content.hero.title}</h1>
 
         <div className={styles.profile}>
           <div

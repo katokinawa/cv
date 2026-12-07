@@ -1,5 +1,6 @@
 .container {
-  height: 100vh;
+  min-height: 100vh;
+  min-height: 100svh;
   width: 100%;
   display: flex;
   align-items: center;
@@ -55,7 +56,8 @@
 }
 
 .title {
-  font-size: 3rem;
+  font-size: clamp(1.7rem, 5vw, 3rem);
+  overflow-wrap: anywhere;
   font-weight: 600;
   color: var(--text);
   margin-bottom: var(--margin-2xl);
@@ -218,9 +220,7 @@
 
 @media (max-width: 768px) {
   .container {
-    height: 100vh;
-    width: 100%;
-    padding: var(--padding-lg);
+    padding: 2rem 1.25rem;
   }
 
   .title {
@@ -252,7 +252,7 @@
   }
 
   .buttons {
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
     gap: var(--gap-lg);
     margin-bottom: var(--margin-xl);
@@ -274,9 +274,7 @@
 
 @media (max-width: 430px) {
   .container {
-    height: 100vh;
-    width: 100%;
-    padding: var(--padding-sm);
+    padding: 2rem 1rem;
   }
 
   .title {
@@ -320,7 +318,7 @@
   }
 
   .socialLink {
-    padding: var(--padding-md);
+    padding: var(--padding-xs);
     border-radius: 50%;
     transition: all 0.3s ease;
   }
