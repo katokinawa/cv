@@ -17,8 +17,9 @@ const App = () => {
       <ContentProvider>
         <div className="app">
           <Hero />
-          <About />
+          <Projects commercial />
           <Experience />
+          <About />
           <Projects />
           <Skills />
           <Education />
