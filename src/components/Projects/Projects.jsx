@@ -10,7 +10,7 @@ import styles from "./Projects.module.css";
 
 const getProjectIcon = (title) => {
   const icons = {
-    "Burgers Restaurant": GiHamburger,
+    "Stellar Burgers": GiHamburger,
     "MATE Clothing Store": HiShoppingBag,
     "Movie Finder": MdMovie,
     Mesto: FaCamera,
