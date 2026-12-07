@@ -184,7 +184,7 @@ a:hover {
 @media (max-width: 768px) {
   :root {
     --font-heading: 1.3rem;
-    --font-text: 0.9rem;
+    --font-text: 1rem;
     --icon-xs: 14px;
     --icon-sm: 18px;
     --icon-md: 22px;
@@ -198,7 +198,7 @@ a:hover {
 @media (max-width: 430px) {
   :root {
     --font-heading: 1.2rem;
-    --font-text: 0.85rem;
+    --font-text: 1rem;
     --icon-xs: 12px;
     --icon-sm: 16px;
     --icon-md: 20px;
